@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "VERBATIM",
+    "slug": "verbatim",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0b0b12"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.verbatim.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "VERBATIM uses the camera to capture photos for building your 3D avatar.",
+        "NSPhotoLibraryUsageDescription": "VERBATIM needs photo access to use existing pictures for your 3D avatar."
+      }
+    },
+    "android": {
+      "package": "com.verbatim.app",
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        { "cameraPermission": "Allow VERBATIM to use the camera to capture avatar photos." }
+      ],
+      [
+        "expo-image-picker",
+        { "photosPermission": "Allow VERBATIM to access photos to build your avatar." }
+      ]
+    ],
+    "extra": {
+      "avatarProvider": "mock",
+      "readyPlayerMeSubdomain": "demo"
+    }
+  }
+}
